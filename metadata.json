@@ -1,0 +1,6 @@
+{
+  "name": "MNEMO",
+  "description": "An invisible AI memory companion based on Calm Technology that passively captures, organizes, and contextually surfaces memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
